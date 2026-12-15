@@ -17,7 +17,8 @@ const sequence = String(recipe.sequence).padStart(3, '0');
 const baseScale = recipe.meta.baseScale;
 const baseScaleOption = recipe.servingOptions.find((option) => option.key === baseScale);
 const timelinePercent = (minutes: number) => Number(((minutes / recipe.timeline.totalMinutes) * 100).toFixed(3));
-const timelineInterval = timelinePercent(5);
+const timelineStep = [5, 10, 15, 30, 60].find((step) => recipe.timeline.totalMinutes / step <= 12) ?? 60;
+const timelineInterval = timelinePercent(timelineStep);
 ---
 
 <BaseLayout title={recipe.title} description={recipe.lede} lang="ja">
@@ -60,7 +61,7 @@ const timelineInterval = timelinePercent(5);
 						<div class="timeline-ruler" aria-hidden="true">
 							<span class="timeline-ruler__label">Minutes</span>
 							<div>
-								{Array.from({ length: recipe.timeline.totalMinutes / 5 + 1 }, (_, index) => index * 5).map((minute) => (
+								{Array.from({ length: Math.floor(recipe.timeline.totalMinutes / timelineStep) + 1 }, (_, index) => index * timelineStep).map((minute) => (
 									<span style={`--position: ${timelinePercent(minute)}%`}>{String(minute).padStart(2, '0')}</span>
 								))}
 							</div>
