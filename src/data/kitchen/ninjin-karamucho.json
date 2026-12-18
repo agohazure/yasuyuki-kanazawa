@@ -1,0 +1,126 @@
+{
+	"schema": "kitchen-recipe/1",
+	"sequence": 17,
+	"title": "人参カラムーチョ",
+	"category": "Salad",
+	"lede": "塩もみして絞った人参をマヨネーズで和え、カラムーチョを砕いて混ぜる。",
+	"provenance": "出典：Ryuto（Nadia）（https://oceans-nadia.com/user/782803/recipe/460006）をもとに、Kitchen形式へ構成と分量切り替えを整理。",
+	"meta": {
+		"baseScale": "1",
+		"timeMinutes": 15,
+		"equipment": [
+			"ボウル"
+		],
+		"tags": [
+			"火を使わない",
+			"人参とマヨは前日可"
+		]
+	},
+	"servingOptions": [
+		{
+			"key": "1",
+			"label": "2人前",
+			"note": "このレシピの基準量。"
+		},
+		{
+			"key": "2",
+			"label": "4人前",
+			"note": "倍量。"
+		}
+	],
+	"ingredientGroups": [
+		{
+			"label": "MAIN",
+			"items": [
+				{
+					"name": "人参",
+					"amounts": {
+						"1": "100g",
+						"2": "200g"
+					},
+					"note": "千切り"
+				},
+				{
+					"name": "塩",
+					"amounts": {
+						"1": "ひとつまみ",
+						"2": "ふたつまみ"
+					}
+				},
+				{
+					"name": "マヨネーズ",
+					"amounts": {
+						"1": "30g",
+						"2": "60g"
+					}
+				},
+				{
+					"name": "カラムーチョ",
+					"amounts": {
+						"1": "30g（小袋1）",
+						"2": "60g（小袋2）"
+					}
+				}
+			]
+		}
+	],
+	"timeline": {
+		"totalMinutes": 15,
+		"baseLabel": "2 servings",
+		"tracks": [
+			{
+				"label": "Prep",
+				"items": [
+					{
+						"start": 0,
+						"end": 2,
+						"title": "千切り・塩",
+						"detail": "",
+						"kind": "active"
+					},
+					{
+						"start": 2,
+						"end": 12,
+						"title": "置く",
+						"detail": "10分",
+						"kind": "passive"
+					},
+					{
+						"start": 12,
+						"end": 15,
+						"title": "絞って和える",
+						"detail": "カラムーチョは直前",
+						"kind": "active"
+					}
+				]
+			}
+		]
+	},
+	"platingTitle": "絞って、直前に和える。",
+	"steps": [
+		{
+			"title": "塩をして置く",
+			"body": "千切りにした人参100gに塩を振って混ぜ、10分置く。"
+		},
+		{
+			"title": "絞る",
+			"body": "手でぎゅっと水分を絞る。水は出続けるので、ある程度でよい。"
+		},
+		{
+			"title": "和える",
+			"body": "マヨネーズ30gとカラムーチョ30gを加えてよく混ぜる。",
+			"tip": "直前：カラムーチョは食べる直前に加える。"
+		}
+	],
+	"platingRules": [
+		{
+			"title": "味がぼやける",
+			"body": "人参の水分をしっかり絞る。"
+		},
+		{
+			"title": "カラムーチョが湿気る",
+			"body": "食べる直前に和える。先に作るときは人参とマヨネーズだけ混ぜておく。"
+		}
+	],
+	"variations": []
+}
